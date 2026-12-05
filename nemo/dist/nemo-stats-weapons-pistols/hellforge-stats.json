@@ -32,7 +32,10 @@
       "projectile.penetration_slowdown": 0.9,
       "damage.standard_damage": 140,
       "damage.durable_damage": 32,
-      "magazine.capacity": 18,
+      "damage.ap_direct": 3,
+      "damage.ap_slight": 2,
+      "damage.ap_large": 2,
+      "magazine.capacity": 16,
       "fire_mode.modes.2": 1,
       "weapon_function.left": 3
     },
@@ -47,11 +50,16 @@
     },
     "P-92 Warrant": {
       "weapon.sway": 0.5,
+      "reload.duration": 1.8,
+      "projectile.velocity": 400,
       "projectile.penetration_slowdown": 0.9,
-      "damage.standard_damage": 115,
-      "damage.durable_damage": 30,
+      "damage.standard_damage": 90,
+      "damage.durable_damage": 10,
+      "damage.ap_direct": 2,
+      "damage.ap_slight": 2,
+      "damage.ap_large": 2,
       "damage.stagger": 15,
-      "magazine.capacity": 18
+      "magazine.capacity": 15
     },
     "M6C/SOCOM Pistol": {
       "weapon.sway": 0.5,
@@ -61,24 +69,30 @@
       "damage.standard_damage": 180,
       "damage.durable_damage": 50,
       "damage.ap_direct": 3,
-      "damage.ap_slight": 3,
+      "damage.ap_slight": 2,
       "damage.ap_large": 2,
       "damage.stagger": 15,
       "magazine.capacity": 12
     },
     "P-4 Senator": {
       "weapon.sway": 0.5,
-      "reload.duration": 3.0,
+      "reload.duration": 2.0,
       "projectile.drag": 0.8,
       "projectile.penetration_slowdown": 0.7,
       "damage.standard_damage": 300,
       "damage.durable_damage": 125,
+      "damage.ap_direct": 3,
+      "damage.ap_slight": 3,
+      "damage.ap_large": 2,
       "damage.stagger": 20
     },
     "P/40-K Bolt Pistol": {
       "weapon.ergonomics": 45,
       "weapon.sway": 0.5,
-      "projectile.penetration_slowdown": 0.7
+      "projectile.penetration_slowdown": 0.7,
+      "damage.ap_direct": 4,
+      "damage.ap_slight": 3,
+      "damage.ap_large": 3
     }
   }
 }

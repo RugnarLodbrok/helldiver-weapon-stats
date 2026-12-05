@@ -3,7 +3,10 @@
   "weapons": {
     "GR-8 Recoilless Rifle": {
       "weapon.sway": 0.9,
-      "reload.duration": 4
+      "reload.duration": 4,
+      "damage.primary.ap_direct": 6,
+      "damage.primary.ap_slight": 6,
+      "damage.primary.ap_large": 6
     },
     "FAF-14 Spear": {
       "weapon.sway": 1,
@@ -24,7 +27,14 @@
     },
     "GP-20 Ultimatum": {
       "weapon.recoil_climb_vertical": 500,
-      "projectile.velocity": 60
+      "projectile.velocity": 60,
+      "explosion.primary.impact.damage.ap_direct": 7
+    },
+    "StA-X3 W.A.S.P. Launcher": {
+      "damage.primary.ap_direct": 5,
+      "damage.primary.ap_slight": 5,
+      "damage.primary.ap_large": 5,
+      "damage.primary.ap_extreme": 5
     },
     "P-34 Breacher": {
       "magazine.capacity": 1,
@@ -36,9 +46,22 @@
     "P-33 Missile Pistol": {
       "reload.duration": 1.8
     },
+    "EAT-17 Expendable Anti-Tank": {
+      "damage.primary.ap_direct": 6,
+      "damage.primary.ap_slight": 6,
+      "damage.primary.ap_large": 6
+    },
+    "EAT-411 Leveller": {
+      "damage.primary.ap_direct": 6,
+      "damage.primary.ap_slight": 6,
+      "damage.primary.ap_large": 6
+    },
     "MLS-4X Commando": {
       "damage.primary.standard_damage": 1650,
-      "damage.primary.durable_damage": 1650
+      "damage.primary.durable_damage": 1650,
+      "damage.primary.ap_direct": 5,
+      "damage.primary.ap_slight": 5,
+      "damage.primary.ap_large": 5
     }
   },
   "stratagems": {
@@ -49,10 +72,10 @@
       "stratagem.cooldown": 70
     },
     "EAT-411 Leveller": {
-      "stratagem.cooldown": 90
+      "stratagem.cooldown": 100
     },
     "MLS-4X Commando": {
-      "stratagem.cooldown": 90
+      "stratagem.cooldown": 70
     },
     "MS-11 Solo Silo": {
       "stratagem.cooldown": 120

@@ -3,6 +3,6 @@
   "id": "nemo-stats-weapons-rocket",
   "name": "Nemo Stats: Weapons Rocket",
   "version": "1.0.0",
-  "description": "Tunes the rocket weapons' damage, reloads, and stratagem cooldowns.\n\n- GR-8 Recoilless Rifle\n- FAF-14 Spear\n- RL-77 Airburst Rocket Launcher\n- GP-20 Ultimatum\n- P-34 Breacher\n- P-33 Missile Pistol\n- MLS-4X Commando",
+  "description": "Tunes the rocket weapons' damage, reloads, and stratagem cooldowns.\n\n- GR-8 Recoilless Rifle\n- FAF-14 Spear\n- RL-77 Airburst Rocket Launcher\n- GP-20 Ultimatum\n- StA-X3 W.A.S.P. Launcher\n- P-34 Breacher\n- P-33 Missile Pistol\n- EAT-17 Expendable Anti-Tank\n- EAT-411 Leveller\n- MLS-4X Commando",
   "gameplay": true
 }

@@ -25,13 +25,16 @@ weapons:
 
   PLAS-1 Scorcher:
     notes: Assault rifle, better ammo economy.
+    weapon.ergonomics: 45                                 # stock 65
     weapon.sway: 0.7                                      # stock 1
+    weapon.recoil_drift_horizontal: 10                    # stock 20
+    weapon.recoil_drift_vertical: 10                      # stock 20
     weapon.horizontal_spread: 5                           # stock 10
     weapon.vertical_spread: 5                             # stock 10
     weapon.fire_rate: 500                                 # stock 350
     damage.standard_damage: 100                           # stock 100
     damage.durable_damage: 50                             # stock 50
-    magazine.capacity: 30                                 # stock 20
+    magazine.capacity: 25                                 # stock 20
     magazine.starting_magazines: 5                        # stock 3
     magazine.spare_magazines: 9                           # stock 5
     magazine.magazines_from_supply: 9                     # stock 5
@@ -40,6 +43,7 @@ weapons:
     notes: |
       Assault rifle/grenade launcher hybrid.
       Shorter charge, better ammo economy.
+    weapon.ergonomics: 45                                 # stock 65
     weapon.sway: 0.7                                      # stock 1
     weapon.horizontal_spread: 5                           # stock 10
     weapon.vertical_spread: 5                             # stock 10
@@ -82,10 +86,11 @@ weapons:
       Low charge time to bombard chaff enemies.
       Better ammo economy.
       Flatter, faster trajectory.
+      Bigger blast.
     weapon.horizontal_spread: 10                          # stock 30
     weapon.vertical_spread: 10                            # stock 30
-    weapon.capacity: 7                                    # stock 3
-    weapon.ergonomics: 40                                 # stock 25
+    weapon.capacity: 6                                    # stock 3
+    weapon.ergonomics: 30                                 # stock 25
     reload.duration: 4
     charge.level_1: 0.1                                   # stock 1
     charge.level_2: 1.9                                   # stock 2.5
@@ -102,4 +107,7 @@ weapons:
     magazine.starting_magazines: 3                        # stock 2
     magazine.spare_magazines: 5                           # stock 4
     magazine.magazines_from_supply: 3                     # stock 2
+    explosion.primary_impact.inner_radius: 3              # stock 2.3
+    explosion.primary_impact.outer_radius: 4              # stock 3
+    explosion.primary_impact.shockwave_radius: 5          # stock 4
     explosion.primary_impact.damage.demolition: 30        # stock 10

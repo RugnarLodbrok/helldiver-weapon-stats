@@ -1,0 +1,64 @@
+description: Tunes the big automaton units' armor for the AV6 pass.
+
+enemies:
+
+  # Hulk Bruiser
+  unnamed_entity_0235:
+    entity::entity.armor: 5                               # stock 4, bruiser body
+    damage_zone:zone_5:zone.armor: 3                      # stock 1, bruiser heatsink
+
+  # Hulk Scorcher
+  unnamed_entity_1059:
+    entity::entity.armor: 5                               # stock 4, scorcher body
+    damage_zone:zone_5:zone.armor: 3                      # stock 1, scorcher heatsink
+
+  # War Strider
+  assault_walker:
+    entity::entity.armor: 5                               # stock 4, main
+    damage_zone:zone_6:zone.armor: 5                      # stock 4, torso
+    damage_zone:zone_7:zone.armor: 3                      # stock 4, grenade launcher
+    damage_zone:zone_8:zone.armor: 3                      # stock 4, grenade launcher
+    damage_zone:zone_12:zone.armor: 3                     # stock 4, heatsink
+    damage_zone:zone_2:zone.armor: 4                      # stock 5, greave
+    damage_zone:zone_3:zone.armor: 4                      # stock 5, greave
+
+  # Vox Engine
+  siege_engine:
+    entity::entity.armor: 6                               # stock 5, body
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, torso
+    damage_zone:zone_17:zone.armor: 4                     # stock 5, sarcophagus
+    damage_zone:zone_17:zone.health: 5000                 # stock 7000, sarcophagus health
+
+  # Factory Strider
+  spawner:
+    damage_zone:zone_20:zone.armor: 6                     # stock 5, front armor
+    damage_zone:zone_21:zone.armor: 6                     # stock 5, side armor left
+    damage_zone:zone_22:zone.armor: 6                     # stock 5, side armor right
+
+  # Annihilator Tank (hull)
+  tank_base:
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, hull front
+
+  # Annihilator Tank (autocannons)
+  tank_autocannons:
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, hull front
+
+  # Annihilator Tank (heavycannon)
+  tank_heavycannon:
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, hull front
+
+  # Annihilator Tank (rocketlauncher)
+  tank_rocketlauncher:
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, hull front
+
+  # Tank turret (heavycannon)
+  tank_turret_heavycannon:
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, turret face
+
+  # Tank turret (autocannons)
+  tank_turret_autocannons:
+    damage_zone:zone_0:zone.armor: 6                      # stock 5, turret front
+
+  # Tank turret (rocketlauncher)
+  tank_turret_rocketlauncher:
+    damage_zone:zone_0:zone.armor: 6                      # stock 3, turret front

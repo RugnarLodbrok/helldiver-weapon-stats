@@ -5,6 +5,9 @@ weapons:
   GR-8 Recoilless Rifle:
     weapon.sway: 0.9                                      # stock 1
     reload.duration: 4                                    # stock 6
+    damage.primary.ap_direct: 6                           # stock 6
+    damage.primary.ap_slight: 6                           # stock 6
+    damage.primary.ap_large: 6                            # stock 6
 
   FAF-14 Spear:
     weapon.sway: 1                                        # stock 1
@@ -29,8 +32,15 @@ weapons:
   GP-20 Ultimatum:
     weapon.recoil_climb_vertical: 500                     # stock 50
     projectile.velocity: 60                               # stock 20
+    explosion.primary.impact.damage.ap_direct: 7          # stock 6
 
   # Retired weapons-utility secondaries reassigned to rocket.
+  StA-X3 W.A.S.P. Launcher:
+    damage.primary.ap_direct: 5                           # stock 6
+    damage.primary.ap_slight: 5                           # stock 6
+    damage.primary.ap_large: 5                            # stock 6
+    damage.primary.ap_extreme: 5                          # stock 6
+
   P-34 Breacher:
     magazine.capacity: 1                                  # stock 1
     magazine.starting_magazines: 1                        # stock 1
@@ -44,6 +54,9 @@ weapons:
   # Stratagem-configured rockets: the cooldown sits with the weapon (the
   # stratagem target is nested under the weapon, the G-7 Pineapple pattern).
   EAT-17 Expendable Anti-Tank:
+    damage.primary.ap_direct: 6                           # stock 6
+    damage.primary.ap_slight: 6                           # stock 6
+    damage.primary.ap_large: 6                            # stock 6
     stratagems:
       EAT-17 Expendable Anti-Tank:
         stratagem.cooldown: 70                            # stock 70
@@ -54,16 +67,22 @@ weapons:
         stratagem.cooldown: 70                            # stock 140
 
   EAT-411 Leveller:
+    damage.primary.ap_direct: 6                           # stock 6
+    damage.primary.ap_slight: 6                           # stock 6
+    damage.primary.ap_large: 6                            # stock 6
     stratagems:
       EAT-411 Leveller:
-        stratagem.cooldown: 90                            # stock 140
+        stratagem.cooldown: 100                           # stock 140
 
   MLS-4X Commando:
     damage.primary.standard_damage: 1650                  # stock 1100
     damage.primary.durable_damage: 1650                   # stock 1100
+    damage.primary.ap_direct: 5                           # stock 6
+    damage.primary.ap_slight: 5                           # stock 6
+    damage.primary.ap_large: 5                            # stock 6
     stratagems:
       MLS-4X Commando:
-        stratagem.cooldown: 90                            # stock 120
+        stratagem.cooldown: 70                            # stock 120
 
   MS-11 Solo Silo:
     stratagems:

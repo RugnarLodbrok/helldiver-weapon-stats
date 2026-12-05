@@ -33,7 +33,10 @@ weapons:
     projectile.penetration_slowdown: 0.9                  # stock 0.25
     damage.standard_damage: 140                           # stock 140
     damage.durable_damage: 32                             # stock 32
-    magazine.capacity: 18                                 # stock 10
+    damage.ap_direct: 3                                   # stock 3
+    damage.ap_slight: 2                                   # stock 3
+    damage.ap_large: 2                                    # stock 3
+    magazine.capacity: 16                                 # stock 10
     fire_mode.modes.2: 1                                  # stock 0; auto mode
     weapon_function.left: 3                               # stock 0; fire-mode selector on the left input
 
@@ -48,11 +51,16 @@ weapons:
 
   P-92 Warrant: # 12x25mm jet-propelled guided
     weapon.sway: 0.5                                      # stock 1
+    reload.duration: 1.8                                  # stock 2
+    projectile.velocity: 400                              # stock 285
     projectile.penetration_slowdown: 0.9                  # stock 0.25
-    damage.standard_damage: 115                           # stock 80
-    damage.durable_damage: 30                             # stock 20
+    damage.standard_damage: 90                            # stock 80
+    damage.durable_damage: 10                             # stock 20
+    damage.ap_direct: 2                                   # stock 3
+    damage.ap_slight: 2                                   # stock 3
+    damage.ap_large: 2                                    # stock 3
     damage.stagger: 15                                    # stock 15
-    magazine.capacity: 18                                 # stock 13
+    magazine.capacity: 15                                 # stock 13
 
   M6C/SOCOM Pistol: # 12.7x40mm suppressed
     weapon.sway: 0.5                                      # stock 1
@@ -62,21 +70,27 @@ weapons:
     damage.standard_damage: 180                           # stock 125
     damage.durable_damage: 50                             # stock 28
     damage.ap_direct: 3                                   # stock 2
-    damage.ap_slight: 3                                   # stock 2
+    damage.ap_slight: 2                                   # stock 2
     damage.ap_large: 2                                    # stock 2
     damage.stagger: 15                                    # stock 15
     magazine.capacity: 12                                 # stock 12
 
   P-4 Senator: # 13x40mm hand cannon
     weapon.sway: 0.5                                      # stock 1
-    reload.duration: 3.0                                  # stock 4.5
+    reload.duration: 2.0                                  # stock 4.5
     projectile.drag: 0.8                                  # stock 1.2
     projectile.penetration_slowdown: 0.7                  # stock 0.25
     damage.standard_damage: 300                           # stock 225
     damage.durable_damage: 125                            # stock 75
+    damage.ap_direct: 3                                   # stock 4
+    damage.ap_slight: 3                                   # stock 4
+    damage.ap_large: 2                                    # stock 4
     damage.stagger: 20                                    # stock 20
 
   P/40-K Bolt Pistol: # 40mm jet-propelled
     weapon.ergonomics: 45                                 # stock 30
     weapon.sway: 0.5                                      # stock 1
     projectile.penetration_slowdown: 0.7                  # stock 0.25
+    damage.ap_direct: 4                                   # stock 4
+    damage.ap_slight: 3                                   # stock 4
+    damage.ap_large: 3                                    # stock 4

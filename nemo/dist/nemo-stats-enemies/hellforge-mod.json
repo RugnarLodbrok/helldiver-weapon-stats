@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "id": "nemo-stats-enemies",
+  "name": "Nemo Stats: Enemies",
+  "version": "1.0.0",
+  "description": "Tunes the big automaton units' armor for the AV6 pass.\n\n- unnamed_entity_0235\n- unnamed_entity_1059\n- assault_walker\n- siege_engine\n- spawner\n- tank_base\n- tank_autocannons\n- tank_heavycannon\n- tank_rocketlauncher\n- tank_turret_heavycannon\n- tank_turret_autocannons\n- tank_turret_rocketlauncher",
+  "gameplay": true
+}

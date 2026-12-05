@@ -44,6 +44,7 @@
       "explosion.shrapnel_count": 24
     },
     "G-123 Thermite": {
+      "explosion.damage.ap_direct": 5,
       "throwable.max_count": 4,
       "throwable.count_from_supply": 2,
       "explosion.inner_radius": 1.5,

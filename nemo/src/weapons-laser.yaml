@@ -17,10 +17,13 @@ weapons:
       Laser anti-tank support weapon.
       Reduced charge up time.
     weapon.sway: 0.7                                      # stock 1
+    damage.primary.ap_direct: 5                           # stock 6
+    damage.primary.ap_slight: 5                           # stock 6
+    damage.primary.ap_large: 5                            # stock 6
     heat.firing_charge: 66                                # stock 100
     heat.charge_gain_per_second: 66                       # stock 33
-    heat.cool_per_second: 8.33                            # stock 6.66; post-shot cooldown 100/8.33 = 12.0 s (was 15.0 s)
-    heat.cool_per_second_overheated: 8.33                 # stock 6.66; match the non-overheated rate
+    heat.cool_per_second: 12.5                            # stock 6.66; post-shot cooldown 100/12.5 = 8.0 s (was 15.0 s)
+    heat.cool_per_second_overheated: 12.5                 # stock 6.66; match the non-overheated rate
 
   R/40-K Hot-Shot Marksman Rifle:
     notes: High damage precise DMR with high fire status effect and bigger ammo.

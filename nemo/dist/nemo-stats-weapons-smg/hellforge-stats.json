@@ -34,7 +34,7 @@
     },
     "SMG-203 Gallant": {
       "weapon.sway": 0.9,
-      "weapon.fire_rate": 450,
+      "weapon.fire_rate": 1380,
       "projectile.drag": 0.6,
       "projectile.penetration_slowdown": 0.7,
       "damage.standard_damage": 75,

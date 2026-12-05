@@ -35,7 +35,7 @@ weapons:
 
   SMG-203 Gallant:
     weapon.sway: 0.9                                      # stock 1
-    weapon.fire_rate: 450                                 # stock 1380
+    weapon.fire_rate: 1380                                # stock 1380
     projectile.drag: 0.6                                  # stock 1.2
     projectile.penetration_slowdown: 0.7                  # stock 0.25
     damage.standard_damage: 75                            # stock 65

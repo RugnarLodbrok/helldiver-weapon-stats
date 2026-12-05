@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "enemies": {
+    "unnamed_entity_0235": {
+      "entity::entity.armor": 5,
+      "damage_zone:zone_5:zone.armor": 3
+    },
+    "unnamed_entity_1059": {
+      "entity::entity.armor": 5,
+      "damage_zone:zone_5:zone.armor": 3
+    },
+    "assault_walker": {
+      "entity::entity.armor": 5,
+      "damage_zone:zone_6:zone.armor": 5,
+      "damage_zone:zone_7:zone.armor": 3,
+      "damage_zone:zone_8:zone.armor": 3,
+      "damage_zone:zone_12:zone.armor": 3,
+      "damage_zone:zone_2:zone.armor": 4,
+      "damage_zone:zone_3:zone.armor": 4
+    },
+    "siege_engine": {
+      "entity::entity.armor": 6,
+      "damage_zone:zone_0:zone.armor": 6,
+      "damage_zone:zone_17:zone.armor": 4,
+      "damage_zone:zone_17:zone.health": 5000
+    },
+    "spawner": {
+      "damage_zone:zone_20:zone.armor": 6,
+      "damage_zone:zone_21:zone.armor": 6,
+      "damage_zone:zone_22:zone.armor": 6
+    },
+    "tank_base": {
+      "damage_zone:zone_0:zone.armor": 6
+    },
+    "tank_autocannons": {
+      "damage_zone:zone_0:zone.armor": 6
+    },
+    "tank_heavycannon": {
+      "damage_zone:zone_0:zone.armor": 6
+    },
+    "tank_rocketlauncher": {
+      "damage_zone:zone_0:zone.armor": 6
+    },
+    "tank_turret_heavycannon": {
+      "damage_zone:zone_0:zone.armor": 6
+    },
+    "tank_turret_autocannons": {
+      "damage_zone:zone_0:zone.armor": 6
+    },
+    "tank_turret_rocketlauncher": {
+      "damage_zone:zone_0:zone.armor": 6
+    }
+  }
+}

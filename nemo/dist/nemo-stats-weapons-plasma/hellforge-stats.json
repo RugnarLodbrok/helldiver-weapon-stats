@@ -22,18 +22,22 @@
       "magazine.magazines_from_supply": 12
     },
     "PLAS-1 Scorcher": {
+      "weapon.ergonomics": 45,
       "weapon.sway": 0.7,
+      "weapon.recoil_drift_horizontal": 10,
+      "weapon.recoil_drift_vertical": 10,
       "weapon.horizontal_spread": 5,
       "weapon.vertical_spread": 5,
       "weapon.fire_rate": 500,
       "damage.standard_damage": 100,
       "damage.durable_damage": 50,
-      "magazine.capacity": 30,
+      "magazine.capacity": 25,
       "magazine.starting_magazines": 5,
       "magazine.spare_magazines": 9,
       "magazine.magazines_from_supply": 9
     },
     "PLAS-101 Purifier": {
+      "weapon.ergonomics": 45,
       "weapon.sway": 0.7,
       "weapon.horizontal_spread": 5,
       "weapon.vertical_spread": 5,
@@ -67,8 +71,8 @@
     "PLAS-45 Epoch": {
       "weapon.horizontal_spread": 10,
       "weapon.vertical_spread": 10,
-      "weapon.capacity": 7,
-      "weapon.ergonomics": 40,
+      "weapon.capacity": 6,
+      "weapon.ergonomics": 30,
       "reload.duration": 4,
       "charge.level_1": 0.1,
       "charge.level_2": 1.9,
@@ -85,6 +89,9 @@
       "magazine.starting_magazines": 3,
       "magazine.spare_magazines": 5,
       "magazine.magazines_from_supply": 3,
+      "explosion.primary_impact.inner_radius": 3,
+      "explosion.primary_impact.outer_radius": 4,
+      "explosion.primary_impact.shockwave_radius": 5,
       "explosion.primary_impact.damage.demolition": 30
     }
   }

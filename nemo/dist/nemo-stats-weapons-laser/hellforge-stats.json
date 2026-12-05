@@ -3,10 +3,13 @@
   "weapons": {
     "LAS-99 Quasar Cannon": {
       "weapon.sway": 0.7,
+      "damage.primary.ap_direct": 5,
+      "damage.primary.ap_slight": 5,
+      "damage.primary.ap_large": 5,
       "heat.firing_charge": 66,
       "heat.charge_gain_per_second": 66,
-      "heat.cool_per_second": 8.33,
-      "heat.cool_per_second_overheated": 8.33
+      "heat.cool_per_second": 12.5,
+      "heat.cool_per_second_overheated": 12.5
     },
     "R/40-K Hot-Shot Marksman Rifle": {
       "weapon.ergonomics": 40,
